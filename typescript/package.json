@@ -1,0 +1,23 @@
+{
+  "name": "@pydantic/logfire-node-example",
+  "private": true,
+  "version": "1.0.0",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning index.ts",
+    "typecheck": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "logfire": "*"
+  },
+  "devDependencies": {
+    "@opentelemetry/semantic-conventions": "^1.30.0",
+    "@tsconfig/node22": "^22.0.0",
+    "typescript": "^5.8.2"
+  }
+}
